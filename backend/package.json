@@ -1,0 +1,38 @@
+{
+  "name": "cctv-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node ../frontend/node_modules/tsx/dist/cli.mjs server.ts",
+    "start": "NODE_ENV=production node ../frontend/node_modules/tsx/dist/cli.mjs server.ts"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "jimp": "^1.6.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.15.3",
+    "socket.io": "^4.8.3",
+    "systeminformation": "^5.31.5",
+    "tail": "^2.2.6"
+  },
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/tail": "^2.2.3",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.2"
+  }
+}
